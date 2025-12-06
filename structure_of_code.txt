@@ -1,0 +1,11 @@
+Project_Folder/
+│
+├── input_data_tt.xlsx                #  input file by sir as given (naming should be insured)
+├── seating_logic.py                  # Phase 1 Code
+├── attendance_generator.py           # Phase 2 Code
+├── Dockerfile                        # Phase 3 File
+├── docker-compose.yml                # Phase 3 File
+│
+└── photos/                           # Folder
+    ├── nopic.jpg                     # Placeholder image
+    └── (Student images...)

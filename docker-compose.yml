@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  exam-system:
+    build: .
+    container_name: exam_automation_container
+    volumes:
+      # Maps your current folder (.) to the container folder (/app)
+      # This allows the generated Excel and PDF files to appear instantly on your Windows machine
+      - .:/app
